@@ -1,0 +1,16 @@
+{
+  "archive": "VEIL-X-inference-v1.zip",
+  "sha256": "75dbbf20284eacb6e382ae167b4432b4b323112cbcab7da1a33af1513bfede4a",
+  "files": {
+    "reports/phase3_frozen.json": "24611a69984f6c44f42b1189ee950163a5545b3c919765e88f121f3ba6d97b2d",
+    "reports/phase4_frozen.json": "c6ff027de35959fd776863416a0a1eb6f641172369755cc4d929d72219eb7d83",
+    "models/insightface_buffalo_l_v0.7/det_10g.onnx": "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91",
+    "models/phase4/vec/F1_mask/best.safetensors": "193120c7cabcf3eceda49131d1f9c50f118f2ac6999c76450569779fee8a38af",
+    "models/phase4/vec/F2_sunglasses/best.safetensors": "5f922a4c85edc0cc5c9b671d0fecd33b2b0830cdf9f79721e71e3a216a64627d",
+    "models/phase4/vec/F3_hand_object/best.safetensors": "11ab8363fde3fbb135571d18852db50a545c49cc29485a98eeb85b93fbe75b48",
+    "models/phase4/vec/F4_random_patch/best.safetensors": "1eeff01fa90b3386b365ec749019db92435a946d4e79aa84cf005fe66850a7e5",
+    "models/phase4/vec/F5_extreme_lighting/best.safetensors": "25b875f6d3a6f5712df8b6ccbb502b994c2a5ddc1cea54ead9bdde29d8590b27",
+    "models/minchul__cvlface_adaface_ir101_webface4m/f2b38d9e24bfe301490d8dd081d8924b102333dd/model.safetensors": "21adb6220e8799a0e658f16946df9649c7269f432fe9810a7b9c4ad1241080a8",
+    "models/minchul__cvlface_arcface_ir101_webface4m/5846a5e96fbe1094952a414c78ce5b057c92d013/model.safetensors": "e90e0c8e24c94409fe53c2254a1343ef54f48a3a66b885b8ff69aefa21660ee7"
+  }
+}

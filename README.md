@@ -65,6 +65,31 @@ no stored images.
 
 ---
 
+## Restore a private research installation on Windows
+
+With Git and GitHub CLI installed, sign into an account that can read the private
+runtime release. In PowerShell, run the following once.
+
+```powershell
+gh auth login
+gh repo clone MeezaUni/VEIL-X
+cd VEIL-X
+.\Restore-VEIL-X.cmd
+```
+
+The launcher verifies ten inference files, then starts the usual Python setup. Install
+`uv` first or accept the launcher's install prompt. Later launches reuse the model files.
+Run `.\Restore-VEIL-X.cmd models` to restore and verify only. The archive includes
+the detector, both recognition models, the five final visibility models and both frozen
+decision and diagnostic files. The original training data and example images are omitted.
+Use your own inputs for the demo. This restores inference, not the training environment.
+
+For an offline model restore, pass the original private ZIP to
+`powershell -NoProfile -ExecutionPolicy Bypass -File scripts/restore-runtime.ps1 -Archive PATH_TO_ZIP`.
+The script checks the archive and individual files against [the manifest](scripts/runtime-manifest.json)
+and stops on conflicts. Keep model files private and follow the research-use terms.
+Without private access, use the manual runtime pack instructions below.
+
 ## Quick start (Windows, one click)
 
 **Requirements:**
@@ -77,7 +102,7 @@ no stored images.
 2. **Add the runtime pack.**
    - Get **`VEIL-X_runtime_pack.zip`** (about 80 MB) from the project owner.
    - Put it, still zipped, **next to `run_veilx.bat`** in the extracted folder.
-   - It contains the frozen decision files and demo images that are not published on GitHub.
+   - It contains the frozen decision files and demo images that are not in the public source tree.
 3. **Double-click `run_veilx.bat`.**
    - **First run** (5–15 minutes): it unpacks the runtime pack and installs Python 3.12 and all
      libraries in a private `.venv-app` folder. Your system Python is not touched. It then
