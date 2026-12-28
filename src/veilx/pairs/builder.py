@@ -348,7 +348,10 @@ def _clustered(
             f"requested {n_g} genuine pairs but only {len(pool)} are available "
             f"(cap {spec.genuine_cap_per_identity}/identity, distinct sources and content)"
         )
-    out: Raw = [(*pool[j], "genuine") for j in sorted(rng.choice(len(pool), n_g, replace=False))]
+    out: Raw = []
+    for j in sorted(rng.choice(len(pool), n_g, replace=False)):
+        first, second = pool[int(j)]
+        out.append((first, second, "genuine"))
 
     sizes = np.array([len(groups[i]) for i in identities], dtype=np.int64)
     capacity = (int(sizes.sum()) ** 2 - int((sizes**2).sum())) // 2
